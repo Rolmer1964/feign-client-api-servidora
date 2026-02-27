@@ -1,0 +1,7 @@
+server:
+  port: 8081 # Porta onde a API irá rodar
+
+spring:
+  mvc:
+    servlet:
+      path: /api # Prefixo padrão para todos os controllers REST
